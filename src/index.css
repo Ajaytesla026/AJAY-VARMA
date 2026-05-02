@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-slate-950: #020617;
+  --color-emerald-500: #10b981;
+  --color-emerald-400: #34d399;
+}
+
+:root {
+  --emerald-glow: 0 0 40px rgba(16, 185, 129, 0.2);
+  --text-gradient: linear-gradient(to bottom right, #6ee7b7, #10b981, #115e59);
+}
+
+body {
+  background-color: var(--color-slate-950);
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(6, 78, 59, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(30, 58, 138, 0.1) 0px, transparent 50%);
+  color: white;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.text-gradient-emerald {
+  background: var(--text-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.dot-grid {
+  background-image: radial-gradient(#1e293b 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
